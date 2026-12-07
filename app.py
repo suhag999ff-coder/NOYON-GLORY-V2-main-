@@ -26,6 +26,17 @@ import warnings
 from datetime import datetime
 from typing import Any, Dict, List, Optional, Tuple
 
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.route("/")
+def home():
+    return "NOYON GLORY V2 is Running!"
+
+if __name__ == "__main__":
+    app.run(debug=True)
+
 if sys.platform == "win32":
     try:
         if hasattr(sys.stdout, "reconfigure"):
