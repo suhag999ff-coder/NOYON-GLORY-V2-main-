@@ -1,0 +1,60 @@
+{
+  "clan_id": "3107839248",
+  "region": "BD",
+  "group_id": "3107839248_10",
+  "created_at": 1796646037.331451,
+  "accounts": [
+    {
+      "uid": "8539472627",
+      "password": "EE9EE04443ACF40C6BF1A9DB4D645550702E10EEE3A6A370FF4886F59CAAB9BB",
+      "account_id": "19361443095",
+      "nickname": "NOYON_BIGDF",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IjEiLCJ0eXAiOiJKV1QifQ.eyJhY2NvdW50X2lkIjoxOTM2MTQ0MzA5NSwibmlja25hbWUiOiJmeXBzZDNkbklTb2xmQ0k9Iiwibm90aV9yZWdpb24iOiJCRCIsImxvY2tfcmVnaW9uIjoiQkQiLCJleHRlcm5hbF9pZCI6IjIxYWY4YTVlNGZiY2E3ZDk5OTdiYTFjOGZjM2I5Yzg4IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjEzNC4yMSIsImNsaWVudF92ZXJzaW9uX2NvZGUiOiIyMDE5MTIxMjI5IiwiZW11bGF0b3Jfc2NvcmUiOjAsImlzX2VtdWxhdG9yIjpmYWxzZSwiY291bnRyeV9jb2RlIjoiQkQiLCJleHRlcm5hbF91aWQiOjg1Mzk0NzI2MjcsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTUiLCJleHAiOjE3OTY2NzQ4MzV9.kyKH2uzExvlMBYjaTA0-UWTIxLE-fEq_C1Cn8-xWmfA",
+      "server_url": "https://clientbp.ppmainecoonghj.com",
+      "functional_addrs": "202.81.106.16:39699",
+      "informational_addrs": "202.81.106.79:39801",
+      "server_time": 1796646035,
+      "aes_ak": "6e42875c4dd3797f5214212802100201",
+      "iv_i": "5f7af4527de57b7a7411214005100000"
+    },
+    {
+      "uid": "8539472626",
+      "password": "25279DDB013899CAA58634045A224F372E53B879F2DF4AD44130EAD639DBF166",
+      "account_id": "19361443086",
+      "nickname": "NOYON_9L68S",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IjEiLCJ0eXAiOiJKV1QifQ.eyJhY2NvdW50X2lkIjoxOTM2MTQ0MzA4Niwibmlja25hbWUiOiJmeXBzZDNkbldpOVVBRGM9Iiwibm90aV9yZWdpb24iOiJCRCIsImxvY2tfcmVnaW9uIjoiQkQiLCJleHRlcm5hbF9pZCI6IjkxN2VmYTg5MmM0ZjA1MDE3Y2Q1OTI2ODk5ZDFjOTBlIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjEzNC4yMSIsImNsaWVudF92ZXJzaW9uX2NvZGUiOiIyMDE5MTIxMjI5IiwiZW11bGF0b3Jfc2NvcmUiOjAsImlzX2VtdWxhdG9yIjpmYWxzZSwiY291bnRyeV9jb2RlIjoiQkQiLCJleHRlcm5hbF91aWQiOjg1Mzk0NzI2MjYsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTUiLCJleHAiOjE3OTY2NzQ4MzV9.3Clo7fdXiG-RNzYVn83a_mr-wm61XT_d0dYQZH5a-8A",
+      "server_url": "https://clientbp.ppmainecoonghj.com",
+      "functional_addrs": "202.81.106.94:39699",
+      "informational_addrs": "202.81.106.44:39801",
+      "server_time": 1796646035,
+      "aes_ak": "328e83b77c5ffd770256212802301325",
+      "iv_i": "03b6f0b97c7ffe722432214011300126"
+    },
+    {
+      "uid": "8539472628",
+      "password": "83BC670ADF9741262E9946468C84355511A086DF6D0662B8923A67D17AF26F57",
+      "account_id": "19361443120",
+      "nickname": "NOYON_FKR1J",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IjEiLCJ0eXAiOiJKV1QifQ.eyJhY2NvdW50X2lkIjoxOTM2MTQ0MzEyMCwibmlja25hbWUiOiJmeXBzZDNkbkpTZ3dDUzQ9Iiwibm90aV9yZWdpb24iOiJCRCIsImxvY2tfcmVnaW9uIjoiQkQiLCJleHRlcm5hbF9pZCI6IjZiYTUwZTU4ZjZiYWVkMjFiMWQ0N2VkYjI3YmNmNGE4IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjEzNC4yMSIsImNsaWVudF92ZXJzaW9uX2NvZGUiOiIyMDE5MTIxMjI5IiwiZW11bGF0b3Jfc2NvcmUiOjAsImlzX2VtdWxhdG9yIjpmYWxzZSwiY291bnRyeV9jb2RlIjoiQkQiLCJleHRlcm5hbF91aWQiOjg1Mzk0NzI2MjgsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTUiLCJleHAiOjE3OTY2NzQ4MzZ9.z3Fi3AkdfK7k3cSJottsSilCO5gEWRKIRgM3O2JiHz0",
+      "server_url": "https://clientbp.ppmainecoonghj.com",
+      "functional_addrs": "148.222.66.152:39699",
+      "informational_addrs": "202.81.106.106:39801",
+      "server_time": 1796646036,
+      "aes_ak": "f068cd7ecf77fd775048201848321210",
+      "iv_i": "c150be70ff74ff735400201045300012"
+    },
+    {
+      "uid": "8539472636",
+      "password": "E7C93ABC8A1835B45F6726624D4876E0BE5717DB0229099990C5C5C167C545D7",
+      "account_id": "19361443153",
+      "nickname": "NOYON_ZR9ZG",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IjEiLCJ0eXAiOiJKV1QifQ.eyJhY2NvdW50X2lkIjoxOTM2MTQ0MzE1Mywibmlja25hbWUiOiJmeXBzZDNkbk9URmJZaU09Iiwibm90aV9yZWdpb24iOiJCRCIsImxvY2tfcmVnaW9uIjoiQkQiLCJleHRlcm5hbF9pZCI6ImI5OGE4MTE1MDlhMmIzNWE1MzVmMDAxNTI2Mjk1ZWYwIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjEzNC4yMSIsImNsaWVudF92ZXJzaW9uX2NvZGUiOiIyMDE5MTIxMjI5IiwiZW11bGF0b3Jfc2NvcmUiOjAsImlzX2VtdWxhdG9yIjpmYWxzZSwiY291bnRyeV9jb2RlIjoiQkQiLCJleHRlcm5hbF91aWQiOjg1Mzk0NzI2MzYsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTUiLCJleHAiOjE3OTY2NzQ4MzZ9.llVH8ZSAJusSRnqUjUaqKXv-uo2jK9l5WwZ0GgR-X8E",
+      "server_url": "https://clientbp.ppmainecoonghj.com",
+      "functional_addrs": "202.81.106.41:39699",
+      "informational_addrs": "202.81.106.108:39801",
+      "server_time": 1796646036,
+      "aes_ak": "55c78da64fd777775258200808320004",
+      "iv_i": "64fffea87ff676737131200001310004"
+    }
+  ]
+}

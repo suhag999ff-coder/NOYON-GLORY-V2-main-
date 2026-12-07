@@ -1,0 +1,21 @@
+{
+  "clan_id": "3107839248",
+  "region": "BD",
+  "group_id": "3107839248_5",
+  "created_at": 1796326639.3579261,
+  "accounts": [
+    {
+      "uid": "8526591894",
+      "password": "0E5177436CCB0917E8D1B7A99CC17B894AC443C8E1A77D3A7153C40777E8AFFB",
+      "account_id": "19324707143",
+      "nickname": "JXE_O7KAT",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IjEiLCJ0eXAiOiJKV1QifQ.eyJhY2NvdW50X2lkIjoxOTMyNDcwNzE0Mywibmlja25hbWUiOiJlejF3WjNZUEtDSTIiLCJub3RpX3JlZ2lvbiI6IkJEIiwibG9ja19yZWdpb24iOiJCRCIsImV4dGVybmFsX2lkIjoiZTVkOGIyM2Y5YTE3MTk1MWE0NTQzMTUxYzA1MTljMzkiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTM0LjIxIiwiY2xpZW50X3ZlcnNpb25fY29kZSI6IjIwMTkxMjEyMjkiLCJlbXVsYXRvcl9zY29yZSI6MCwiaXNfZW11bGF0b3IiOmZhbHNlLCJjb3VudHJ5X2NvZGUiOiJCRCIsImV4dGVybmFsX3VpZCI6ODUyNjU5MTg5NCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1NSIsImV4cCI6MTc5NjM1NTQzOH0.YCEl5REVvKtrvux7DPI7ph-Pj-I5PEnkIAivvjvfhgI",
+      "server_url": "https://clientbp.ppmainecoonghj.com",
+      "functional_addrs": "202.81.106.63:39699",
+      "informational_addrs": "202.81.106.108:39801",
+      "server_time": 1796326638,
+      "aes_ak": "0e5f5fc55b57e7770056210008024130",
+      "iv_i": "3f672ccb7b77f6762413214001404132"
+    }
+  ]
+}
